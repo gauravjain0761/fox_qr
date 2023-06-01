@@ -16,7 +16,6 @@
 .idea/
 
 # Visual Studio Code related
-.vscode/
 
 # Flutter/Dart/Pub related
 **/doc/api/
@@ -75,3 +74,5 @@ app.*.map.json
 /android/app/debug
 /android/app/*
 /android/app/release
+config.bat
+node_modules
